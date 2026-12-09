@@ -9,8 +9,8 @@
 | :--- | :--- | :--- | :--- |
 | 0 | Workspace rules | DONE | Created `RULES.md`, `STATUS.md`, `.gitignore`, and initialized git. |
 | 1 | Workflow (flash drive + notebook + GitHub) | DONE | Created `start.sh`/`start.ps1`, `sync.sh`/`sync.ps1`, GitHub Actions workflows, `README_WORKFLOW.md`. |
-| 2 | App architecture | TODO | Flutter + Riverpod + go_router + Drift + feature-first structure. |
-| 3 | Design system | TODO | Light/Dark glassmorphism theme, `shared/glass/*`, SVG icons, Humo logo, `docs/design.md`. |
+| 2 | App architecture | DONE | Scaffolded `humo_english/` (`pubspec.yaml`, Drift schema, `AuthService`, `BandEstimator`, `AppStrings`, `architecture.md`, unit tests). |
+| 3 | Design system | DOING | Building Light/Dark glassmorphism theme, `shared/glass/*`, SVG icons, Humo logo, `docs/design.md`. |
 | 4 | Download manager | TODO | GitHub manifest + Release assets, Range resume, SHA-256, background sync, tests. |
 | 5 | Vocabulary (30 methods) | TODO | FSRS/SM-2 scheduler, 10 card types, 30 methods Gym + per-method download packs. |
 | 6 | Reading (30 methods) | TODO | Split reader, all Academic question types, locate-in-text, 30 methods Gym. |
