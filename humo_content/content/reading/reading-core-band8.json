@@ -1,0 +1,41 @@
+{
+  "id": "reading-core-band8",
+  "skill": "reading",
+  "method": null,
+  "title": "Academic Reading Core (Band 6-9)",
+  "version": "1.0.0",
+  "band_range": "6.0-9.0",
+  "items": [
+    {
+      "id": "rd-urban-heat-01",
+      "title": "Mitigating Urban Heat Islands Through Reflective Architecture",
+      "topic": "architecture",
+      "band_tier": 8.0,
+      "paragraphs": [
+        "Rapid urbanization over the past half-century has replaced permeable vegetation with heat-absorbing asphalt and concrete, raising city temperatures by up to 4 degrees Celsius above surrounding rural areas.",
+        "Recent trials in arid metropolitan zones demonstrate that high-albedo roof coatings can reflect nearly 80 percent of incoming solar radiation, lowering peak indoor cooling demand by roughly 18 percent.",
+        "Critics nevertheless caution that reflective pavements at street level may inadvertently redirect glare toward adjacent glass facades unless paired with deciduous street-tree canopies."
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "trueFalseNotGiven",
+          "prompt": "Urban areas can become up to 4 degrees warmer than nearby countryside.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "correct_answer": "TRUE",
+          "explanation": "Paragraph 1 explicitly states city temperatures rise by up to 4 degrees Celsius above surrounding rural areas.",
+          "evidence_paragraph_index": 0
+        },
+        {
+          "id": "q2",
+          "type": "trueFalseNotGiven",
+          "prompt": "High-albedo roof coatings are more expensive than planting deciduous trees.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "correct_answer": "NOT GIVEN",
+          "explanation": "Cost comparisons between roof coatings and street trees are not mentioned in the passage.",
+          "evidence_paragraph_index": 2
+        }
+      ]
+    }
+  ]
+}

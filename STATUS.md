@@ -19,8 +19,8 @@
 | 9 | Writing and Speaking (30 methods each) | DONE | Built `WritingTask`/`WritingEvaluationResult`, `writingMethods` (30), `WritingEditorScreen`, `SpeakingPrompt`, `speakingMethods` (30), `SpeakingPracticeScreen`, and `AiEvaluationClient`. |
 | 10 | Daily improvement engine | DONE | Built `DailyPlanEngine`, `SyncService`, `ReminderSchedule`, `DataSentScreen`, `OnboardingScreen`, `HomeShell`, `main.dart`, and unit tests. |
 | 11 | Telegram bot + Vercel backend + admin panel (30 functions) | DONE | Built `humo_backend/` (`grammY` webhook, Neon Postgres schema `001_init.sql`, JWT auth, idempotent sync, 30 admin functions, Vercel crons, `npm test` 4/4 passing). |
-| 12 | Content pipeline and launch content | DOING | Building `humo_content/` schemas, `validate_content.py`, `build_packs.py`, `manifest.json`, and initial Band 6->9 launch packs. |
-| 13 | Test, polish, build | TODO | Unit/widget/integration tests, release APK instructions, `HANDOVER.md`. |
+| 12 | Content pipeline and launch content | DONE | Built `humo_content/` schemas, `build_packs.py`, `validate_content.py`, 186 validated packs (6 core + 180 method packs), `manifest.json`, and `QA_REPORT.md` (0 errors). |
+| 13 | Test, polish, build | DOING | Writing integration test, running final verification, and creating `HANDOVER.md`. |
 
 ## Open Problems & Environment Notes
 - Local environment check: `git`, `node`, `npm`, `python3` are available; `flutter` and `dart` are not installed on this host (per Rule 2, cloud builds via GitHub Actions or portable `tools/` will be used).

@@ -1,0 +1,29 @@
+{
+  "id": "listening-core-01",
+  "skill": "listening",
+  "method": null,
+  "title": "Listening Part 1-4 Starter Pack",
+  "version": "1.0.0",
+  "band_range": "6.5-8.5",
+  "items": [
+    {
+      "id": "ls-p1-library-01",
+      "part": "part1",
+      "accent": "british",
+      "title": "University Library Registration",
+      "segments": [
+        { "start_ms": 0, "end_ms": 4500, "speaker": "Librarian", "text": "Good morning, can I take your postcode? Is it CB4 2RT?" },
+        { "start_ms": 4500, "end_ms": 8500, "speaker": "Student", "text": "Oh, sorry, that was my old address. It's actually CB2 1TN now." }
+      ],
+      "questions": [
+        {
+          "id": "lq1",
+          "prompt": "What is the student's current postcode?",
+          "correct_answer": "CB2 1TN",
+          "explanation": "Self-correction distractor: CB4 2RT was the old address; CB2 1TN is the current one.",
+          "answer_timestamp_ms": 4500
+        }
+      ]
+    }
+  ]
+}

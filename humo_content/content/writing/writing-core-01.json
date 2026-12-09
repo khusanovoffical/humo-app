@@ -1,0 +1,18 @@
+{
+  "id": "writing-core-01",
+  "skill": "writing",
+  "method": null,
+  "title": "Writing Task 1 & 2 Band 6-9 Models",
+  "version": "1.0.0",
+  "band_range": "6.0-9.0",
+  "items": [
+    {
+      "id": "wr-t2-remote-work",
+      "type": "task2Opinion",
+      "prompt": "Remote work is becoming increasingly common. Do the advantages of this trend outweigh the disadvantages?",
+      "model_by_band": {
+        "9": "The proliferation of telecommuting has reshaped modern employment. While reduced face-to-face mentorship poses a genuine challenge, I believe the gains in autonomy, talent access, and lower commuting emissions decisively outweigh the drawbacks."
+      }
+    }
+  ]
+}

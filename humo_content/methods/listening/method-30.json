@@ -1,0 +1,15 @@
+{
+  "id": "listening-method-30",
+  "skill": "listening",
+  "method": 30,
+  "title": "Listening Method #30 Drill Pack",
+  "version": "1.0.0",
+  "band_range": "6.0-9.0",
+  "items": [
+    {
+      "id": "listening-method-30-drill-01",
+      "prompt": "Guided IELTS Band 9 drill for listening method #30.",
+      "target_band": 8.0
+    }
+  ]
+}

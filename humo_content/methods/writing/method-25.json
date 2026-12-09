@@ -1,0 +1,15 @@
+{
+  "id": "writing-method-25",
+  "skill": "writing",
+  "method": 25,
+  "title": "Writing Method #25 Drill Pack",
+  "version": "1.0.0",
+  "band_range": "6.0-9.0",
+  "items": [
+    {
+      "id": "writing-method-25-drill-01",
+      "prompt": "Guided IELTS Band 9 drill for writing method #25.",
+      "target_band": 8.0
+    }
+  ]
+}

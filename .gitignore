@@ -4,6 +4,7 @@ build/
 caches/
 tmp/
 .android/
+humo_content/dist/
 *.apk
 *.aab
 *.ipa

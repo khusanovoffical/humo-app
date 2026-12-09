@@ -1,0 +1,15 @@
+{
+  "id": "writing-method-03",
+  "skill": "writing",
+  "method": 3,
+  "title": "Writing Method #3 Drill Pack",
+  "version": "1.0.0",
+  "band_range": "6.0-9.0",
+  "items": [
+    {
+      "id": "writing-method-03-drill-01",
+      "prompt": "Guided IELTS Band 9 drill for writing method #3.",
+      "target_band": 8.0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "translation-core-01",
+  "skill": "translation",
+  "method": null,
+  "title": "EN<->UZ Contrastive Grammar & Academic Sentences",
+  "version": "1.0.0",
+  "band_range": "6.5-9.0",
+  "items": [
+    {
+      "id": "tr-01",
+      "direction": "uzToEn",
+      "grammar_focus": "articles_and_svo",
+      "source_text": "Shaharlarda jamoat transportini rivojlantirish havo ifloslanishini sezilarli darajada kamaytiradi.",
+      "acceptable_models": [
+        "Developing public transport in cities significantly reduces air pollution."
+      ],
+      "key_phrases": ["public transport", "reduces", "air pollution"],
+      "explanation_uz": "O'zbek tilidagi SOV tartibi ingliz tilida SVO (Ega + Kesim + To'ldiruvchi) tartibiga o'tadi."
+    }
+  ]
+}

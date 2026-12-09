@@ -1,0 +1,15 @@
+{
+  "id": "reading-method-18",
+  "skill": "reading",
+  "method": 18,
+  "title": "Reading Method #18 Drill Pack",
+  "version": "1.0.0",
+  "band_range": "6.0-9.0",
+  "items": [
+    {
+      "id": "reading-method-18-drill-01",
+      "prompt": "Guided IELTS Band 9 drill for reading method #18.",
+      "target_band": 8.0
+    }
+  ]
+}

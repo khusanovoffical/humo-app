@@ -1,0 +1,40 @@
+{
+  "id": "vocab-awl-core-01",
+  "skill": "vocabulary",
+  "method": null,
+  "title": "Academic Word List & Band 9 Paraphrases",
+  "version": "1.0.0",
+  "band_range": "6.0-9.0",
+  "items": [
+    {
+      "id": "v-mitigate",
+      "word": "mitigate",
+      "pos": "verb",
+      "ipa": "/ˈmɪt.ɪ.ɡeɪt/",
+      "uzbek": "yumshatmoq, kamaytirmoq",
+      "definition": "To make something harmful, unpleasant, or bad less severe.",
+      "examples": [
+        "Governments must invest in public transit to mitigate urban air pollution."
+      ],
+      "collocations": ["mitigate the effects", "mitigate climate risk"],
+      "synonyms": ["alleviate", "ameliorate", "curb"],
+      "topic": "environment",
+      "band_level": 8.0
+    },
+    {
+      "id": "v-surge",
+      "word": "surge",
+      "pos": "verb/noun",
+      "ipa": "/sɜːdʒ/",
+      "uzbek": "keskin oshmoq / keskin o'sish",
+      "definition": "To increase suddenly and strongly.",
+      "examples": [
+        "Between 2015 and 2022, renewable energy investment surged threefold."
+      ],
+      "collocations": ["surge dramatically", "a sharp surge in"],
+      "synonyms": ["escalate", "soar", "rocket"],
+      "topic": "economy",
+      "band_level": 8.5
+    }
+  ]
+}
