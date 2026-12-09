@@ -15,8 +15,8 @@
 | 5 | Vocabulary (30 methods) | DONE | Built `SrsScheduler`, `VocabEntry` (10 card types), `vocabularyMethods` (30), `SkillGymScreen`, `VocabularyHomeScreen`, and 90-day SRS simulation test. |
 | 6 | Reading (30 methods) | DONE | Built `ReadingPassage`/`ReadingQuestion` (all 14 Academic types), `readingMethods` (30), and `ReadingReaderScreen` with split view, font scaling, locate-in-text, and Gym. |
 | 7 | Listening (30 methods) | DONE | Built `ListeningTrack`/`TranscriptSegment`, `listeningMethods` (30), and `ListeningPlayerScreen` (speed 0.75x-1.25x, A-B loop, exam mode, transcript reveal, Gym). |
-| 8 | Translation (30 methods) | DOING | Building EN<->UZ bidirectional translation models, key-phrase scorer, 9 practice modes, and 30 Translation methods Gym. |
-| 9 | Writing and Speaking (30 methods each) | TODO | Offline tasks/rubrics/charts/recorder + online AI eval contract + 30 methods Gyms. |
+| 8 | Translation (30 methods) | DONE | Built `TranslationItem`/`TranslationSelfScorer` (9 modes), `translationMethods` (30), and `TranslationPracticeScreen` with Gym. |
+| 9 | Writing and Speaking (30 methods each) | DOING | Building Writing Task 1/2 (charts, rubrics, 30 methods Gym), Speaking Parts 1/2/3 (local recorder, 30 methods Gym), and online AI evaluation client. |
 | 10 | Daily improvement engine | TODO | Diagnose -> train weakest -> mock -> spaced review, notifications, data-sent transparency. |
 | 11 | Telegram bot + Vercel backend + admin panel (30 functions) | TODO | TypeScript + grammY + Vercel Functions + Neon Postgres + 30 admin functions. |
 | 12 | Content pipeline and launch content | TODO | Schemas, validators, GitHub Actions packer, launch content + 30 methods per skill. |
