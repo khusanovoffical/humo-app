@@ -1,0 +1,27 @@
+# Humo English — Project Status
+
+> **Product Goal:** Raise learners to IELTS Academic Band 9 in Reading, Listening, Writing, and Speaking (supported by Vocabulary and Translation).
+> **Languages:** Uzbek and English UI; prompts and code comments in English.
+
+## Stage Tracker
+
+| Stage | Title | Status | Notes / Decisions |
+| :--- | :--- | :--- | :--- |
+| 0 | Workspace rules | DONE | Created `RULES.md`, `STATUS.md`, `.gitignore`, and initialized git. |
+| 1 | Workflow (flash drive + notebook + GitHub) | TODO | `start.ps1`, `start.sh`, `sync.ps1`, `sync.sh`, GitHub Actions, `README_WORKFLOW.md`. |
+| 2 | App architecture | TODO | Flutter + Riverpod + go_router + Drift + feature-first structure. |
+| 3 | Design system | TODO | Light/Dark glassmorphism theme, `shared/glass/*`, SVG icons, Humo logo, `docs/design.md`. |
+| 4 | Download manager | TODO | GitHub manifest + Release assets, Range resume, SHA-256, background sync, tests. |
+| 5 | Vocabulary (30 methods) | TODO | FSRS/SM-2 scheduler, 10 card types, 30 methods Gym + per-method download packs. |
+| 6 | Reading (30 methods) | TODO | Split reader, all Academic question types, locate-in-text, 30 methods Gym. |
+| 7 | Listening (30 methods) | TODO | Custom audio player, A-B loop, karaoke transcript, 30 methods Gym. |
+| 8 | Translation (30 methods) | TODO | EN<->UZ bidirectional practice, contrastive grammar, 30 methods Gym. |
+| 9 | Writing and Speaking (30 methods each) | TODO | Offline tasks/rubrics/charts/recorder + online AI eval contract + 30 methods Gyms. |
+| 10 | Daily improvement engine | TODO | Diagnose -> train weakest -> mock -> spaced review, notifications, data-sent transparency. |
+| 11 | Telegram bot + Vercel backend + admin panel (30 functions) | TODO | TypeScript + grammY + Vercel Functions + Neon Postgres + 30 admin functions. |
+| 12 | Content pipeline and launch content | TODO | Schemas, validators, GitHub Actions packer, launch content + 30 methods per skill. |
+| 13 | Test, polish, build | TODO | Unit/widget/integration tests, release APK instructions, `HANDOVER.md`. |
+
+## Open Problems & Environment Notes
+- Local environment check: `git`, `node`, `npm`, `python3` are available; `flutter` and `dart` are not installed on this host (per Rule 2, cloud builds via GitHub Actions or portable `tools/` will be used).
+- Legacy scripts exist in `humo/`; new V2 workflow scripts (`start.sh`, `start.ps1`, `sync.sh`, `sync.ps1`, `README_WORKFLOW.md`) will be placed cleanly in `humo/` and workspace root without breaking existing utilities.
