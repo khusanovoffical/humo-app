@@ -8,7 +8,7 @@
 | Stage | Title | Status | Notes / Decisions |
 | :--- | :--- | :--- | :--- |
 | 0 | Workspace rules | DONE | Created `RULES.md`, `STATUS.md`, `.gitignore`, and initialized git. |
-| 1 | Workflow (flash drive + notebook + GitHub) | TODO | `start.ps1`, `start.sh`, `sync.ps1`, `sync.sh`, GitHub Actions, `README_WORKFLOW.md`. |
+| 1 | Workflow (flash drive + notebook + GitHub) | DONE | Created `start.sh`/`start.ps1`, `sync.sh`/`sync.ps1`, GitHub Actions workflows, `README_WORKFLOW.md`. |
 | 2 | App architecture | TODO | Flutter + Riverpod + go_router + Drift + feature-first structure. |
 | 3 | Design system | TODO | Light/Dark glassmorphism theme, `shared/glass/*`, SVG icons, Humo logo, `docs/design.md`. |
 | 4 | Download manager | TODO | GitHub manifest + Release assets, Range resume, SHA-256, background sync, tests. |

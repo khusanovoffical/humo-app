@@ -1,0 +1,29 @@
+name: Flutter App CI
+
+on:
+  push:
+    paths:
+      - 'humo_english/**'
+      - '.github/workflows/app-ci.yml'
+  pull_request:
+    paths:
+      - 'humo_english/**'
+
+jobs:
+  analyze_and_test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: humo_english
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+          cache: true
+      - name: Install dependencies
+        run: flutter pub get
+      - name: Analyze code
+        run: flutter analyze --fatal-infos
+      - name: Run unit and widget tests
+        run: flutter test
