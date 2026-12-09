@@ -1,0 +1,6 @@
+# Gradle settings tuned for 4 GB RAM notebook and portable USB drive
+org.gradle.jvmargs=-Xmx1536m -XX:MaxMetaspaceSize=512m -Dfile.encoding=UTF-8
+org.gradle.daemon=false
+org.gradle.vfs.watch=false
+org.gradle.parallel=false
+android.useAndroidX=true
