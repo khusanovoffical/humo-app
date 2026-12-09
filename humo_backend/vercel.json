@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/v1/(.*)", "destination": "/api/v1/$1" },
+    { "source": "/telegram/webhook", "destination": "/api/telegram/webhook" }
+  ],
+  "crons": [
+    { "path": "/api/cron/daily-reminders", "schedule": "0 14 * * *" },
+    { "path": "/api/cron/backup-db", "schedule": "0 2 * * *" },
+    { "path": "/api/cron/process-ai-queue", "schedule": "*/5 * * * *" }
+  ]
+}

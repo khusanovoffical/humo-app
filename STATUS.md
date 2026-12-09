@@ -18,8 +18,8 @@
 | 8 | Translation (30 methods) | DONE | Built `TranslationItem`/`TranslationSelfScorer` (9 modes), `translationMethods` (30), and `TranslationPracticeScreen` with Gym. |
 | 9 | Writing and Speaking (30 methods each) | DONE | Built `WritingTask`/`WritingEvaluationResult`, `writingMethods` (30), `WritingEditorScreen`, `SpeakingPrompt`, `speakingMethods` (30), `SpeakingPracticeScreen`, and `AiEvaluationClient`. |
 | 10 | Daily improvement engine | DONE | Built `DailyPlanEngine`, `SyncService`, `ReminderSchedule`, `DataSentScreen`, `OnboardingScreen`, `HomeShell`, `main.dart`, and unit tests. |
-| 11 | Telegram bot + Vercel backend + admin panel (30 functions) | DOING | Building `humo_backend/` (TypeScript + grammY + Vercel Functions + Neon Postgres migrations + 30 admin functions + tests). |
-| 12 | Content pipeline and launch content | TODO | Schemas, validators, GitHub Actions packer, launch content + 30 methods per skill. |
+| 11 | Telegram bot + Vercel backend + admin panel (30 functions) | DONE | Built `humo_backend/` (`grammY` webhook, Neon Postgres schema `001_init.sql`, JWT auth, idempotent sync, 30 admin functions, Vercel crons, `npm test` 4/4 passing). |
+| 12 | Content pipeline and launch content | DOING | Building `humo_content/` schemas, `validate_content.py`, `build_packs.py`, `manifest.json`, and initial Band 6->9 launch packs. |
 | 13 | Test, polish, build | TODO | Unit/widget/integration tests, release APK instructions, `HANDOVER.md`. |
 
 ## Open Problems & Environment Notes
