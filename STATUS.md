@@ -13,8 +13,8 @@
 | 3 | Design system | DONE | Created Light/Dark glassmorphism theme (`AppColors`, `AppTheme`), `shared/glass/*`, 21 SVG icons, Humo logo SVGs, `docs/design.md`, `/debug/gallery`, theme widget tests. |
 | 4 | Download manager | DONE | Built `ContentPack`/`ContentManifest`, `DownloadManager` (Range resume, SHA-256, backoff, storage check), `LibraryScreen`, and mock-server unit tests. |
 | 5 | Vocabulary (30 methods) | DONE | Built `SrsScheduler`, `VocabEntry` (10 card types), `vocabularyMethods` (30), `SkillGymScreen`, `VocabularyHomeScreen`, and 90-day SRS simulation test. |
-| 6 | Reading (30 methods) | DOING | Building Reading models (all Academic question types), split reader UI, locate-in-text highlight, and 30 Reading methods Gym. |
-| 7 | Listening (30 methods) | TODO | Custom audio player, A-B loop, karaoke transcript, 30 methods Gym. |
+| 6 | Reading (30 methods) | DONE | Built `ReadingPassage`/`ReadingQuestion` (all 14 Academic types), `readingMethods` (30), and `ReadingReaderScreen` with split view, font scaling, locate-in-text, and Gym. |
+| 7 | Listening (30 methods) | DOING | Building Listening models (4 parts, accents, timestamps), custom audio player (A-B loop, speed, exam mode), and 30 Listening methods Gym. |
 | 8 | Translation (30 methods) | TODO | EN<->UZ bidirectional practice, contrastive grammar, 30 methods Gym. |
 | 9 | Writing and Speaking (30 methods each) | TODO | Offline tasks/rubrics/charts/recorder + online AI eval contract + 30 methods Gyms. |
 | 10 | Daily improvement engine | TODO | Diagnose -> train weakest -> mock -> spaced review, notifications, data-sent transparency. |
